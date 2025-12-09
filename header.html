@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCA Bank - Header Pur HTML/CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="header.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="top-header">
+            <div class="containers header-content">
+
+                <!-- Logo + Navigation Desktop -->
+                <div class="nav-left">
+                    <a href="/" class="logo">
+                        <img src="/assets/logo1.webp" alt="CCA Bank" width="100" height="100">
+                    </a>
+
+                    <nav class="desktop-nav">
+                        <a href="#">PARTICULIERS</a>
+                        <a href="#">GE/PMI/PME</a>
+                        <a href="#">INSTITUTIONNELS</a>
+
+                        <div class="dropdown">
+                            <button class="dropdown-toggle">
+                                NOS PROGRAMMES
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M19 9l-7 7-7-7" />
+                                </svg>
+                            </button>
+                            <!-- Sous-menu-->
+                            <!-- <div class="dropdown-menu">...</div> -->
+                        </div>
+
+                        <a href="#">A PROPOS</a>
+                        <a href="#">CONTACT</a>
+                    </nav>
+                </div>
+
+                <!-- Devenir client + menu button -->
+                <div class="nav-right">
+                    <!-- Devenir client -->
+                    <button class="btn-client">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none">
+                            <path
+                                d="M12.31 8.94999C12.27 8.94999 12.21 8.94999 12.16 8.94999C11.11 8.90999 10.28 8.05999 10.28 6.99999C10.28 5.91999 11.15 5.04999 12.23 5.04999C13.31 5.04999 14.18 5.92999 14.18 6.99999C14.19 8.05999 13.36 8.91999 12.31 8.94999Z"
+                                fill="currentColor" />
+                            <path
+                                d="M9.48999 11.96C8.15999 12.85 8.15999 14.3 9.48999 15.19C11 16.2 13.48 16.2 14.99 15.19C16.32 14.3 16.32 12.85 14.99 11.96C13.48 10.96 11.01 10.96 9.48999 11.96Z"
+                                fill="currentColor" />
+                            <path opacity="0.4"
+                                d="M18.24 2H6.23999C4.57999 2 3.23999 3.33 3.23999 4.97V15.88C3.23999 17.52 4.57999 18.85 6.23999 18.85H6.99999C7.79999 18.85 8.55999 19.16 9.11999 19.72L10.83 21.41C11.61 22.18 12.88 22.18 13.66 21.41L15.37 19.72C15.93 19.16 16.7 18.85 17.49 18.85H18.24C19.9 18.85 21.24 17.52 21.24 15.88V4.97C21.24 3.33 19.9 2 18.24 2ZM12.24 5.05C13.32 5.05 14.19 5.93 14.19 7C14.19 8.06 13.35 8.91 12.31 8.95C12.27 8.95 12.21 8.95 12.16 8.95C11.11 8.91 10.28 8.06 10.28 7C10.29 5.93 11.16 5.05 12.24 5.05ZM14.99 15.19C13.48 16.2 11 16.2 9.48999 15.19C8.15999 14.31 8.15999 12.85 9.48999 11.96C11.01 10.95 13.49 10.95 14.99 11.96C16.32 12.85 16.32 14.3 14.99 15.19Z"
+                                fill="currentColor" />
+                        </svg>
+                        <span>Devenir client</span>
+                    </button>
+
+                    <!-- Comptes -->
+                    <button class="btn-account">
+                        <svg width="25" height="24" viewBox="0 0 25 24" fill="none">
+                            <path opacity="0.4"
+                                d="M11.21 2.23L6.22 4.10001C5.07 4.53001 4.13 5.89 4.13 7.12V14.55C4.13 15.73 4.91002 17.28 5.86002 17.99L10.16 21.2C11.57 22.26 13.89 22.26 15.3 21.2L19.6 17.99C20.55 17.28 21.33 15.73 21.33 14.55V7.12C21.33 5.89 20.39 4.53001 19.24 4.10001L14.25 2.23C13.4 1.92 12.04 1.92 11.21 2.23Z"
+                                fill="currentColor" />
+                            <path
+                                d="M12.62 11.3C12.64 11.3 12.66 11.3 12.68 11.3H12.7H12.72C13.87 11.26 14.77 10.33 14.78 9.17003C14.78 7.99003 13.82 7.03003 12.64 7.03003C11.46 7.03003 10.5 7.99003 10.5 9.17003C10.52 10.32 11.42 11.26 12.62 11.3Z"
+                                fill="currentColor" />
+                            <path
+                                d="M14.91 13.4101C13.7 12.6101 11.74 12.6101 10.52 13.4101C9.95999 13.7901 9.63 14.3301 9.63 14.8901C9.63 15.4601 9.94999 15.9801 10.52 16.3601C11.13 16.7601 11.92 16.9701 12.71 16.9701C13.5 16.9701 14.3 16.7701 14.9 16.3601C15.46 15.9801 15.79 15.4401 15.79 14.8801C15.8 14.3101 15.48 13.7901 14.91 13.4101Z"
+                                fill="currentColor" />
+                        </svg>
+                        <span class="desktop-only">Mes comptes</span>
+                    </button>
+
+                    <!-- Langue -->
+                    <div class="lang-selector">
+                        <select>
+                            <option value="en">EN</option>
+                            <option value="fr" selected>FR</option>
+                        </select>
+                    </div>
+
+                    <!-- Bouton menu -->
+                    <button class="mobile-menu-btn">
+                        <svg width="39" height="38" viewBox="0 0 39 38" fill="none">
+                            <path opacity="0.4"
+                                d="M25.781 3.1665H12.5126C6.74931 3.1665 3.31348 6.60234 3.31348 12.3657V25.6182C3.31348 31.3973 6.74931 34.8332 12.5126 34.8332H25.7651C31.5285 34.8332 34.9643 31.3973 34.9643 25.634V12.3657C34.9801 6.60234 31.5443 3.1665 25.781 3.1665Z"
+                                fill="white" />
+                            <path
+                                d="M27.0628 13.0625H11.2295C10.5803 13.0625 10.042 12.5242 10.042 11.875C10.042 11.2258 10.5803 10.6875 11.2295 10.6875H27.0628C27.712 10.6875 28.2503 11.2258 28.2503 11.875C28.2503 12.5242 27.712 13.0625 27.0628 13.0625Z"
+                                fill="white" />
+                            <path
+                                d="M27.0628 20.1875H11.2295C10.5803 20.1875 10.042 19.6492 10.042 19C10.042 18.3508 10.5803 17.8125 11.2295 17.8125H27.0628C27.712 17.8125 28.2503 18.3508 28.2503 19C28.2503 19.6492 27.712 20.1875 27.0628 20.1875Z"
+                                fill="white" />
+                            <path
+                                d="M27.0628 27.3125H11.2295C10.5803 27.3125 10.042 26.7742 10.042 26.125C10.042 25.4758 10.5803 24.9375 11.2295 24.9375H27.0628C27.712 24.9375 28.2503 25.4758 28.2503 26.125C28.2503 26.7742 27.712 27.3125 27.0628 27.3125Z"
+                                fill="white" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section Hero -->
+    <section class="hero-section">
+
+
+        <div class="audio-player-card">
+            <div class="audio-player">
+                <audio id="myAudio" src="https://ccabank.cm/assets/track.mp3"></audio>
+
+                <!-- Bouton Play/Pause personnalisé -->
+                <button class="play-btn" onclick="togglePlay()">
+                    <svg class="play-icon" viewBox="0 0 24 24" fill="white">
+                        <path d="M8 5v14l11-7L8 5z" />
+                    </svg>
+                    <svg class="pause-icon" viewBox="0 0 24 24" fill="white" style="display:none">
+                        <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
+                    </svg>
+                </button>
+
+                <!-- Texte descriptif à côté de l'audio -->
+                <div class="audio-description">
+                    <p><strong>Écoutez pourquoi nous sommes les meilleurs</strong></p>
+                </div>
+            </div>
+
+
+
+            <!-- Cartes de catégories -->
+            <div class="category-cards">
+                <!-- Carte Particuliers -->
+                <div class="category-card">
+                    <div class="card-header purple">
+                        <div class="card-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3 class="card-title">PARTICULIERS</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-description">
+                            Découvrez nos solutions bancaires pensées pour vous accompagner au quotidien, sécuriser
+                            votre
+                            épargne et financer vos projets personnels en toute sérénité.
+                        </p>
+                        <button class="card-button">
+                            <i class="fas fa-plus-circle"></i>
+                            Accéder aux informations
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Carte GE/PMI/PME -->
+                <div class="category-card">
+                    <div class="card-header orange">
+                        <div class="card-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="card-title">GE/PMI/PME</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-description">
+                            Bénéficiez de services bancaires conçus pour les entreprises afin d'optimiser vos opérations
+                            financières et soutenir la croissance de votre activité.
+                        </p>
+                        <button class="card-button">
+                            <i class="fas fa-plus-circle"></i>
+                            Accéder aux informations
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Carte Institutionnels -->
+                <div class="category-card">
+                    <div class="card-header violet">
+                        <div class="card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3 class="card-title">INSTITUTIONNELS</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-description">
+                            Optimisez votre impact et votre gestion financière avec nos solutions bancaires
+                            spécialisées,
+                            adaptées aux besoins uniques des institutions publiques et privées.
+                        </p>
+                        <button class="card-button">
+                            <i class="fas fa-plus-circle"></i>
+                            Accéder aux informations
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+
+
+
+    <div class="second-line">
+        <img src="/assets/second-line.7ca77b97.png" alt="">
+    </div>
+
+    <section class="contain">
+        <div class="headers">
+            <hr>
+            <h2><span>Nos</span><br>COMPTES ET SERVICES</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </div>
+                <h2>Comptes aux<br>Particuliers</h2>
+                <p>Une gamme de services bancaires taillée à votre mesure pour fructifier vos fonds et en assurer la
+                    sécurité.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+                    </svg>
+                </div>
+                <h2>Réseaux d'agences et<br>GAB du CCA Bank</h2>
+                <p>Nous sommes présents dans les 10 régions du Cameroun : Réseau d'agence & réseau de GAB.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="9" y1="3" x2="9" y2="21"></line>
+                    </svg>
+                </div>
+                <h2>Comptes aux<br>Entreprises</h2>
+                <p>La garantie du résultat à travers des conditions souples et des conseils personnalisés.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </div>
+                <h2>Transfert<br>d'argent</h2>
+                <p>Nos solutions de transfert d'argent rapides, sécurisées et moins chères.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                        <line x1="1" y1="10" x2="23" y2="10"></line>
+                    </svg>
+                </div>
+                <h2>Cartes de<br>retrait</h2>
+                <p>Choisissez la carte qui vous convient et facilitez-vous la vie !</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon-wrapper">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                        <path d="M16 11l2 2 4-4"></path>
+                    </svg>
+                </div>
+                <h2>Qui peut être<br>client ?</h2>
+                <p>Quels sont les avantages à être client au Crédit Communautaire d'Afrique ?</p>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SECTION CARTES VISA + SOLUTIONS DIGITALES -->
+    <section class="cards-digital-section">
+
+        <!-- PARTIE HAUTE : Cartes VISA -->
+        <div class="cards-bank">
+            <div class="cards cards-bank-content">
+
+                <div class="visa-cards">
+                    <img src="/assets/card-group-2.webp" width="500px" height="400px" alt="Cartes VISA CCA Bank"
+                        class="visa-group-image" loading="lazy">
+                </div>
+
+                <!-- Texte + bouton -->
+                <div class="cards-text">
+                    <span class="tag-bank">Carte CCA-Bank</span>
+                    <h2>Nos cartes VISA interopérables<br>à l’international.</h2>
+                    <a href="#" class="btn-more">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- PARTIE BASSE : Solutions digitales -->
+        <div class="digital-section">
+            <div class="digital-text">
+                <span class="tag-bank">Prêt d’urgence</span>
+                <h2>Découvrez nos solutions digitales<br>à la portée de tous.</h2>
+                <div class="digital-buttons">
+                    <a href="#" class="btn-more">En savoir plus</a>
+                    <a href="#" class="btn-out">Prendre Rendez-vous</a>
+                </div>
+            </div>
+
+            <!-- Image du couple âgé avec smartphone (image officielle) -->
+            <div class="digital-image">
+                <img src="/assets/happy-business.webp" width="500px"
+                    alt="Couple utilisant les solutions digitales CCA Bank" class="digital-couple-image" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CCA section Insight -->
+    <section class="cca-insight">
+        <!-- Décorations en arrière-plan -->
+        <div class="circle-top-right"></div>
+        <div class="square-bottom-left"></div>
+        <div class="big-circle-top"></div>
+        <div class="big-circle-bottom"></div>
+
+        <div class="container">
+            <div class="insight-grid">
+
+                <!-- === CARTE MAGAZINE (avec effet empilé au hover) === -->
+                <div class="magazine-wrapper">
+                    <div class="magazine-card">
+                        <div class="magazine-inner">
+                            <div class="magazine-content">
+                                <div class="magazine-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                        <path
+                                            d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM9 17H7V10H9V17ZM13 17H11V7H13V17ZM17 17H15V13H17V17Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <h3 class="magazine-title">CCA INSIGHT - AVRIL 2025</h3>
+                                <p class="magazine-text">
+                                    Ce nouveau numéro vous offre une immersion dans l’univers de CCA Bank, à travers un
+                                    ...
+                                </p>
+                                <div class="magazine-footer">
+                                    <span class="edition">Édition Avril 2025</span>
+                                    <a href="#" target="_blank" class="arrow-btn">
+                                        <svg width="20" height="20" viewBox="0 0 16 16" fill="none">
+                                            <path d="M6 12L10 8L6 4" stroke="white" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cartes empilées derrière (effet 3D) -->
+                    <div class="stacked-card stacked-1"></div>
+                    <div class="stacked-card stacked-2"></div>
+                </div>
+
+
+                <div class="insight-text-content">
+                    <div class="insight-heading">
+                        <span class="dash"></span>
+                        <h2>CCA <span class="orange">Insight</span></h2>
+                    </div>
+
+                    <p class="insight-description">
+                        Découvrez notre collection exclusive de magazines dédiés à l'actualité financière, aux tendances
+                        du marché et aux conseils d'investissement. Restez informé avec nos analyses d'experts et nos
+                        dossiers approfondis.
+                    </p>
+
+                    <ul class="insight-features">
+                        <li><span class="dot"></span> Analyses économiques mensuelles</li>
+                        <li><span class="dot"></span> Conseils d'investissement personnalisés</li>
+                        <li><span class="dot"></span> Tendances du marché africain</li>
+                    </ul>
+
+                    <div class="insight-buttons">
+                        <a href="#" class="btn-primary">Découvrir nos magazines</a>
+                        <a href="#" class="btn-secondary">S’abonner gratuitement</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- SECTION WOMEN BANKING -->
+    <section class="women-banking">
+        <div class="women-content">
+
+            <!-- Bloc texte à gauche -->
+            <div class="women-text">
+                <h2>WOMEN BANKING</h2>
+                <div class="underline"></div>
+                <p>Programme visant à faciliter l’accès aux produits et services financiers pour les femmes.</p>
+                <h3 class="program-title">CCA First Lady</h3>
+                <ul class="program-list">
+                    <li>Compte Courant (Individuel)</li>
+                    <li>Compte d’épargne individuel</li>
+                    <li>Business</li>
+                </ul>
+                <a href="#" class="btn-purple">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <section class="actualite-section">
+        <!-- En-tête -->
+        <div class="actualite-header">
+            <div class="actualite-title-wrapper">
+                <hr>
+                <h2><span>NOTRE</span><br>ACTUALITÉ</h2>
+                <p class="actualite-subtitle">
+                    Les dernières nouvelles, technologies et ressources de CCA Bank.
+                </p>
+            </div>
+            <a href="#" class="btn-tout-savoir">Tout savoir</a>
+        </div>
+
+        <!-- Carrousel d'actualités -->
+        <div class="carousel-wrapper">
+            <div class="carousel-container">
+                <!-- Radio buttons pour navigation -->
+                <input type="radio" name="slider" id="slide1" checked>
+                <input type="radio" name="slider" id="slide2">
+                <input type="radio" name="slider" id="slide3">
+                <input type="radio" name="slider" id="slide4">
+                <input type="radio" name="slider" id="slide5">
+
+                <div class="carousel-track">
+                    <!-- Carte 1 -->
+                    <div class="actualite-card card1">
+                        <div class="card-image">
+                            <img src="/assets/5-african-call-1-1735296575069.png" alt="">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Nouvelle offre de crédit immobilier à taux préférentiel</h3>
+                        </div>
+                    </div>
+
+                    <!-- Carte 2 -->
+                    <div class="actualite-card card2">
+                        <div class="card-image">
+                            <img src="/assets/a1adabf1-525c-42dc-9240-328530119d88-1761134067002.jpeg" alt="">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Signature d'une convention entre CCA-Bank et l'Ordre National des Médecins du Cameroun
+                            </h3>
+                        </div>
+                    </div>
+
+                    <!-- Carte 3 -->
+                    <div class="actualite-card card3">
+                        <div class="card-image">
+                            <img src="/assets/african-call-center-worker-3.png" alt="">
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>L'Economie Business Awards : CCA-Bank reçoit le prix de meilleure entreprise du secteur
+                                bancaire</h3>
+                        </div>
+                    </div>
+
+                    <!-- Carte 4 -->
+                    <div class="actualite-card card4">
+                        <div class="card-image">
+                            [Image 4]
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>CCA-Bank ouvre ses offres digitales à la diaspora au Forum Black to Africa Paris</h3>
+                        </div>
+                    </div>
+
+                    <!-- Carte 5 -->
+                    <div class="actualite-card card5">
+                        <div class="card-image">
+                            [Image 5]
+                            <div class="card-overlay"></div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Lancement du nouveau service bancaire mobile CCA-Pay</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boutons de navigation -->
+            <div class="carousel-controls">
+                <label for="slide1" class="carousel-label">
+                    <i class="fas fa-chevron-left"></i>
+                </label>
+                <label for="slide2" class="carousel-label next">
+                    <i class="fas fa-chevron-right"></i>
+                </label>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Section Tarifs -->
+    <section class="section-tarif">
+        <div class="tarif-card">
+            <div class="tarif-text">
+                <h2>Tarifaire</h2>
+                <p>du 4ème trimestre 2025</p>
+            </div>
+
+            <button class="btn-download">
+                Télécharger le tarifaire <span>📄</span>
+            </button>
+        </div>
+
+        <div class="logos">
+            <img src="/assets/western-union.webp" alt="">
+            <img src="/assets/ria.webp" alt="">
+            <img src="/assets/kori.webp" alt="">
+            <img src="/assets/juba.webp" alt="">
+        </div>
+    </section>
+
+    <!-- Bande violette -->
+    <section class="section-rapport">
+        <div class="rapport-images">
+            <img src="rapport1.png" class="img-r1" alt="">
+            <img src="rapport2.png" class="img-r2" alt="">
+            <img src="rapport3.png" class="img-r3" alt="">
+        </div>
+
+        <div class="rapport-content">
+            <h3>Rapport annuel de CCA-Bank</h3>
+            <button class="btn-download2">
+                Télécharger (pdf) <span>📄</span>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- Barre d'infos fixe en bas -->
+    <div class="fixed-bottom-bar">
+        <div class="container bar-content">
+
+
+            <div class="left-group">
+                <div class="exclamation-icon">
+                    <svg width="36" height="36" viewBox="0 0 24 24" fill="none">
+                        <circle cx="12" cy="12" r="11" fill="white" stroke="#ffa726c7" stroke-width="0" />
+                        <path d="M12 7V13" stroke="#ffa726c7" stroke-width="3" stroke-linecap="round" />
+                        <circle cx="12" cy="17" r="1.5" fill="#ffa726c7" />
+                    </svg>
+                </div>
+                <p class="bar-text">
+                    Les membres de notre équipe sont là pour vous aider. Parlez à un conseiller
+                </p>
+            </div>
+
+            <!-- Boutons de la barre d'infos -->
+            <div class="bar-buttons">
+                <button class="btn-livechat">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    LiveChat
+                </button>
+                <button class="btn-feedback">Feedback</button>
+            </div>
+
+        </div>
+    </div>
+
+
+</body>
+
+</html>

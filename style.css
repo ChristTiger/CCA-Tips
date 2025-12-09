@@ -1,0 +1,297 @@
+/* Reset & base */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(to right, #4b0082, #8a2be2);
+  color: white;
+}
+
+.top-bar {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 10px 0;
+}
+
+.top-bar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.top-nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.user-actions button,
+.user-actions select {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 12px;
+  margin-left: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 80px 0;
+  background-image: url(/assets/Section\ 1.png);
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.btn-primary {
+  background: #ffa500;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Tabs */
+.tabs-section {
+  background: #ffa500;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: #4b0082;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: white;
+  color: #4b0082;
+}
+
+/* Services */
+.services {
+  padding: 80px 0;
+  background: #f9f9f9;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.service-card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.service-card.orange {
+  background: #ffa500;
+  color: white;
+}
+
+.btn-secondary {
+  background: #4b0082;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Accounts */
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  width: 200px;
+  height: 4px;
+  background: #ffa500;
+  position: absolute;
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.account-item {
+  background: #f5f0ff;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.account-item .icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Cards banner */
+.cards-banner {
+  background: #ffa500;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.cards-banner img {
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Digital */
+.digital {
+  padding: 100px 0;
+}
+
+.digital-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid #4b0082;
+  color: #4b0082;
+  padding: 12px 24px;
+  margin-left: 15px;
+  border-radius: 6px;
+}
+
+/* Insight */
+.insight {
+  background: #4b0082;
+  color: white;
+  padding: 100px 0;
+}
+
+.insight-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 50px;
+  align-items: center;
+}
+
+.insight-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.btn-orange {
+  background: #ffa500;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+  background: #2a0060;
+  color: white;
+  padding: 80px 0 40px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+  margin-bottom: 50px;
+}
+
+.btn-islamic {
+  background: #ffa500;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 6px;
+  margin-top: 20px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2.8rem;
+  }
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tab {
+    width: 80%;
+  }
+}
